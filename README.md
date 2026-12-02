@@ -4,10 +4,10 @@ AI engineer and application developer from Ciudad Juárez, Mexico. I build **exp
 for business data**: systems that answer questions in natural language without putting the data or
 the decision at risk.
 
-- 🎓 **MSc in Artificial Intelligence & Data Analytics**, UACJ (2026), final grade 9.88/10
-- 🏆 **1st place**, Engineering (Master's), 12th International Meeting of Young Researchers in the State of Chihuahua (2026)
-- 💼 **10+ years** in SQL, ETL and data analysis for logistics and customs
-- 🔬 Interests: neuro-symbolic AI, NLP, ontologies, local LLMs, decision support for SMEs
+- MSc in Artificial Intelligence & Data Analytics**, UACJ (2026), final grade 9.88/10
+- **1st place**, Engineering (Master's), 12th International Meeting of Young Researchers in the State of Chihuahua (2026)
+- **10+ years** in SQL, ETL and data analysis for logistics and customs
+- Interests: neuro-symbolic AI, NLP, ontologies, local LLMs, decision support for SMEs
 
 ### Featured project
 
@@ -26,5 +26,4 @@ food distributor. This public demo runs on synthetic data.
 
 - [ColabFiles](https://github.com/ErikaDenisse29/ColabFiles): coursework notebooks from my MSc (NLP,
   regression, EDA, big data with PySpark and MongoDB)
-
-📫 erikadmv29@gmail.com
+erikadmv29@gmail.com
